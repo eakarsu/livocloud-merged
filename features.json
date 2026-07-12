@@ -1,0 +1,4842 @@
+[
+  {
+    "name": "A Parts Join",
+    "canonicalKey": "a join parts",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + aParts.join(",
+      "+\n\t\t\t\t\t\taParts.join("
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/advanced-datatable/js/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4507",
+        "route": " + aParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/data-tables/jquery.dataTables.js:4554",
+        "route": "+\n\t\t\t\t\t\taParts.join(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Alert",
+    "canonicalKey": "alert",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert("
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8669",
+        "route": " + thePath;\n\t\t\t\t\t\t\tutil.serverPost(url, sysDat);\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\t// Add rows\n\t\t\t\t\tvar numberOfRowsToAdd = parseInt(dat[3], 10);\n\t\t\t\t\tsessionPaths.addRows(shortReportElementId, thePath, pathItem, numberOfRowsToAdd);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t},\n\texpandSessionPathsResponse: function(dat) {\n\t\t// Expand the specified path item\n\t\t// alert(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Application",
+    "canonicalKey": "application",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/application"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/application.js",
+        "route": "/application",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/application.js",
+        "route": "/application",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/application.js",
+        "route": "/application",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/application.js",
+        "route": "/application",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Body App Settings",
+    "canonicalKey": "body setting",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/body.app.settings"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/body.app.settings.js",
+        "route": "/body.app.settings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/body.app.settings.js",
+        "route": "/body.app.settings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/body.app.settings.js",
+        "route": "/body.app.settings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/body.app.settings.js",
+        "route": "/body.app.settings",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Body Ldap",
+    "canonicalKey": "body ldap",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/body.ldap"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/body.ldap.js",
+        "route": "/body.ldap",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/body.ldap.js",
+        "route": "/body.ldap",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/body.ldap.js",
+        "route": "/body.ldap",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/body.ldap.js",
+        "route": "/body.ldap",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ca",
+    "canonicalKey": "ca",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "+ca+"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/angularjs/angular.min.js:43",
+        "route": "+ca+",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/angularjs/angular.min.js:43",
+        "route": "+ca+",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ca Length 1 4096 D C Warn",
+    "canonicalKey": "1 4096 c ca d length warn",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "+ca).length+1,4096<d&&c.warn("
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/angularjs/angular.min.js:44",
+        "route": "+ca).length+1,4096<d&&c.warn(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/angularjs/angular.min.js:44",
+        "route": "+ca).length+1,4096<d&&c.warn(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Calendar",
+    "canonicalKey": "calendar",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._calendar",
+      "/scripts/calendar"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._calendar.js",
+        "route": "/scripts/._calendar",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/calendar.js",
+        "route": "/scripts/calendar",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/calendar.js",
+        "route": "/scripts/calendar",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Charts Amcharts",
+    "canonicalKey": "amchart charts",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._charts-amcharts",
+      "/scripts/charts-amcharts"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._charts-amcharts.js",
+        "route": "/scripts/._charts-amcharts",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/charts-amcharts.js",
+        "route": "/scripts/charts-amcharts",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/charts-amcharts.js",
+        "route": "/scripts/charts-amcharts",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Charts Flotcharts",
+    "canonicalKey": "charts flotchart",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._charts-flotcharts",
+      "/scripts/charts-flotcharts"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._charts-flotcharts.js",
+        "route": "/scripts/._charts-flotcharts",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/charts-flotcharts.js",
+        "route": "/scripts/charts-flotcharts",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/charts-flotcharts.js",
+        "route": "/scripts/charts-flotcharts",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Checkout",
+    "canonicalKey": "checkout",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._checkout",
+      "/scripts/checkout"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/._checkout.js",
+        "route": "/scripts/._checkout",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/checkout.js",
+        "route": "/scripts/checkout",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/frontend/pages/scripts/checkout.js",
+        "route": "/scripts/checkout",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Coming Soon",
+    "canonicalKey": "coming soon",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._coming-soon",
+      "/scripts/coming-soon"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._coming-soon.js",
+        "route": "/scripts/._coming-soon",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/coming-soon.js",
+        "route": "/scripts/coming-soon",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/coming-soon.js",
+        "route": "/scripts/coming-soon",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Companies",
+    "canonicalKey": "company",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/companies"
+    ],
+    "sourceProjects": [
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/companies.js",
+        "route": "/companies",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/companies.js",
+        "route": "/companies",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Context Menu",
+    "canonicalKey": "components context menu",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-context-menu",
+      "/scripts/components-context-menu"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-context-menu.js",
+        "route": "/scripts/._components-context-menu",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-context-menu.js",
+        "route": "/scripts/components-context-menu",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-context-menu.js",
+        "route": "/scripts/components-context-menu",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Dropdowns",
+    "canonicalKey": "components dropdown",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-dropdowns",
+      "/scripts/components-dropdowns"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-dropdowns.js",
+        "route": "/scripts/._components-dropdowns",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-dropdowns.js",
+        "route": "/scripts/components-dropdowns",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-dropdowns.js",
+        "route": "/scripts/components-dropdowns",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Editors",
+    "canonicalKey": "components editor",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-editors",
+      "/scripts/components-editors"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-editors.js",
+        "route": "/scripts/._components-editors",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-editors.js",
+        "route": "/scripts/components-editors",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-editors.js",
+        "route": "/scripts/components-editors",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Form Tools",
+    "canonicalKey": "components form",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-form-tools",
+      "/scripts/components-form-tools"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-form-tools.js",
+        "route": "/scripts/._components-form-tools",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-form-tools.js",
+        "route": "/scripts/components-form-tools",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-form-tools.js",
+        "route": "/scripts/components-form-tools",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Form Tools2",
+    "canonicalKey": "components form tools2",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-form-tools2",
+      "/scripts/components-form-tools2"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-form-tools2.js",
+        "route": "/scripts/._components-form-tools2",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-form-tools2.js",
+        "route": "/scripts/components-form-tools2",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-form-tools2.js",
+        "route": "/scripts/components-form-tools2",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Ion Sliders",
+    "canonicalKey": "components ion slider",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-ion-sliders",
+      "/scripts/components-ion-sliders"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-ion-sliders.js",
+        "route": "/scripts/._components-ion-sliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-ion-sliders.js",
+        "route": "/scripts/components-ion-sliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-ion-sliders.js",
+        "route": "/scripts/components-ion-sliders",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Jqueryui Sliders",
+    "canonicalKey": "components jqueryui slider",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-jqueryui-sliders",
+      "/scripts/components-jqueryui-sliders"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-jqueryui-sliders.js",
+        "route": "/scripts/._components-jqueryui-sliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-jqueryui-sliders.js",
+        "route": "/scripts/components-jqueryui-sliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-jqueryui-sliders.js",
+        "route": "/scripts/components-jqueryui-sliders",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Knob Dials",
+    "canonicalKey": "components dial knob",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-knob-dials",
+      "/scripts/components-knob-dials"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-knob-dials.js",
+        "route": "/scripts/._components-knob-dials",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-knob-dials.js",
+        "route": "/scripts/components-knob-dials",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-knob-dials.js",
+        "route": "/scripts/components-knob-dials",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Nouisliders",
+    "canonicalKey": "components nouislider",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-nouisliders",
+      "/scripts/components-nouisliders"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-nouisliders.js",
+        "route": "/scripts/._components-nouisliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-nouisliders.js",
+        "route": "/scripts/components-nouisliders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-nouisliders.js",
+        "route": "/scripts/components-nouisliders",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Components Pickers",
+    "canonicalKey": "components picker",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._components-pickers",
+      "/scripts/components-pickers"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._components-pickers.js",
+        "route": "/scripts/._components-pickers",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/components-pickers.js",
+        "route": "/scripts/components-pickers",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/components-pickers.js",
+        "route": "/scripts/components-pickers",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Contact Us",
+    "canonicalKey": "contact us",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._contact-us",
+      "/scripts/contact-us"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._contact-us.js",
+        "route": "/scripts/._contact-us",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/contact-us.js",
+        "route": "/scripts/contact-us",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/._contact-us.js",
+        "route": "/scripts/._contact-us",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/contact-us.js",
+        "route": "/scripts/contact-us",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/contact-us.js",
+        "route": "/scripts/contact-us",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/frontend/pages/scripts/contact-us.js",
+        "route": "/scripts/contact-us",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Custom",
+    "canonicalKey": "custom",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._custom",
+      "/scripts/custom"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._custom.js",
+        "route": "/scripts/._custom",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/custom.js",
+        "route": "/scripts/custom",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/custom.js",
+        "route": "/scripts/custom",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Cut File Path Document Contextmenu",
+    "canonicalKey": "contextmenu cut document file path",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + cutFilePath);\n                    $(document).contextmenu("
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/custom.js:393",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/custom.js:408",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/custom.js:320",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/custom.js:335",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/custom.js:320",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/custom.js:335",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/custom.js:393",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/custom.js:408",
+        "route": " + cutFilePath);\n                    $(document).contextmenu(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Dashboard",
+    "canonicalKey": "dashboard",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/dashboard"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/dashboard.js",
+        "route": "/dashboard",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/dashboard.js",
+        "route": "/dashboard",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/dashboard.js",
+        "route": "/dashboard",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/dashboard.js",
+        "route": "/dashboard",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Deployments",
+    "canonicalKey": "deployment",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/deployments"
+    ],
+    "sourceProjects": [
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/deployments.js",
+        "route": "/deployments",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/deployments.js",
+        "route": "/deployments",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Devices",
+    "canonicalKey": "device",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/devices"
+    ],
+    "sourceProjects": [
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/devices.js",
+        "route": "/devices",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/devices.js",
+        "route": "/devices",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Dir Get Absolute Path If Dir Null Dir Is Directory Delete Dir Dir Log D",
+    "canonicalKey": "absolute d dir directory get if is log null path",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      ", dir.getAbsolutePath());\n                if (dir != null && dir.isDirectory()) {\n                    deleteDir(dir);\n                }\n                Log.d("
+    ],
+    "sourceProjects": [
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-android-client/src/tr/com/eno/livo/GetUpdates.java:292",
+        "route": ", dir.getAbsolutePath());\n                if (dir != null && dir.isDirectory()) {\n                    deleteDir(dir);\n                }\n                Log.d(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ecommerce Index",
+    "canonicalKey": "ecommerce index",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ecommerce-index",
+      "/scripts/ecommerce-index"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ecommerce-index.js",
+        "route": "/scripts/._ecommerce-index",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-index.js",
+        "route": "/scripts/ecommerce-index",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-index.js",
+        "route": "/scripts/ecommerce-index",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ecommerce Orders",
+    "canonicalKey": "ecommerce order",
+    "aliases": [
+      "Ecommerce Orders View"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ecommerce-orders",
+      "/scripts/._ecommerce-orders-view",
+      "/scripts/ecommerce-orders",
+      "/scripts/ecommerce-orders-view"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ecommerce-orders.js",
+        "route": "/scripts/._ecommerce-orders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-orders.js",
+        "route": "/scripts/ecommerce-orders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-orders.js",
+        "route": "/scripts/ecommerce-orders",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ecommerce-orders-view.js",
+        "route": "/scripts/._ecommerce-orders-view",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-orders-view.js",
+        "route": "/scripts/ecommerce-orders-view",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-orders-view.js",
+        "route": "/scripts/ecommerce-orders-view",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ecommerce Products",
+    "canonicalKey": "ecommerce product",
+    "aliases": [
+      "Ecommerce Products Edit"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ecommerce-products",
+      "/scripts/._ecommerce-products-edit",
+      "/scripts/ecommerce-products",
+      "/scripts/ecommerce-products-edit"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ecommerce-products.js",
+        "route": "/scripts/._ecommerce-products",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-products.js",
+        "route": "/scripts/ecommerce-products",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-products.js",
+        "route": "/scripts/ecommerce-products",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ecommerce-products-edit.js",
+        "route": "/scripts/._ecommerce-products-edit",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-products-edit.js",
+        "route": "/scripts/ecommerce-products-edit",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ecommerce-products-edit.js",
+        "route": "/scripts/ecommerce-products-edit",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Encode Uri A Var M Window Device Pixel Ratio 1 Return N Push",
+    "canonicalKey": "1 a device encode m n pixel push ratio return uri var window",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "+encodeURI(a))}var M=window.devicePixelRatio||1;return n.push("
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/gmaps/gmaps.min.js:1",
+        "route": "+encodeURI(a))}var M=window.devicePixelRatio||1;return n.push(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/gmaps/gmaps.min.js:1",
+        "route": "+encodeURI(a))}var M=window.devicePixelRatio||1;return n.push(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Dropzone",
+    "canonicalKey": "dropzone form",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-dropzone",
+      "/scripts/form-dropzone"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-dropzone.js",
+        "route": "/scripts/._form-dropzone",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-dropzone.js",
+        "route": "/scripts/form-dropzone",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-dropzone.js",
+        "route": "/scripts/form-dropzone",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Editable",
+    "canonicalKey": "editable form",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-editable",
+      "/scripts/form-editable"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-editable.js",
+        "route": "/scripts/._form-editable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-editable.js",
+        "route": "/scripts/form-editable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-editable.js",
+        "route": "/scripts/form-editable",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Fileupload",
+    "canonicalKey": "fileupload form",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-fileupload",
+      "/scripts/form-fileupload"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-fileupload.js",
+        "route": "/scripts/._form-fileupload",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-fileupload.js",
+        "route": "/scripts/form-fileupload",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-fileupload.js",
+        "route": "/scripts/form-fileupload",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Icheck",
+    "canonicalKey": "form icheck",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-icheck",
+      "/scripts/form-icheck"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-icheck.js",
+        "route": "/scripts/._form-icheck",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-icheck.js",
+        "route": "/scripts/form-icheck",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-icheck.js",
+        "route": "/scripts/form-icheck",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Image Crop",
+    "canonicalKey": "crop form image",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-image-crop",
+      "/scripts/form-image-crop"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-image-crop.js",
+        "route": "/scripts/._form-image-crop",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-image-crop.js",
+        "route": "/scripts/form-image-crop",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-image-crop.js",
+        "route": "/scripts/form-image-crop",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Samples",
+    "canonicalKey": "form sample",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-samples",
+      "/scripts/form-samples"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-samples.js",
+        "route": "/scripts/._form-samples",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-samples.js",
+        "route": "/scripts/form-samples",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-samples.js",
+        "route": "/scripts/form-samples",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Validation",
+    "canonicalKey": "form validation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-validation",
+      "/scripts/form-validation"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-validation.js",
+        "route": "/scripts/._form-validation",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-validation.js",
+        "route": "/scripts/form-validation",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-validation.js",
+        "route": "/scripts/form-validation",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Form Wizard",
+    "canonicalKey": "form wizard",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._form-wizard",
+      "/scripts/form-wizard"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._form-wizard.js",
+        "route": "/scripts/._form-wizard",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/form-wizard.js",
+        "route": "/scripts/form-wizard",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/form-wizard.js",
+        "route": "/scripts/form-wizard",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "G Class",
+    "canonicalKey": "class g",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "<g class="
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/graph.js:595",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/graph.js:643",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/graph.js:595",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/graph.js:643",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/graph.js:595",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/graph.js:643",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/graph.js:595",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/graph.js:643",
+        "route": "<g class=",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Global Settings",
+    "canonicalKey": "global setting",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/globalSettings"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/globalSettings.js",
+        "route": "/globalSettings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/globalSettings.js",
+        "route": "/globalSettings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/globalSettings.js",
+        "route": "/globalSettings",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/globalSettings.js",
+        "route": "/globalSettings",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Groups",
+    "canonicalKey": "group",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/groups"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/groups.js",
+        "route": "/groups",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/groups.js",
+        "route": "/groups",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/groups.js",
+        "route": "/groups",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/groups.js",
+        "route": "/groups",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Inbox",
+    "canonicalKey": "inbox",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._inbox",
+      "/scripts/inbox"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._inbox.js",
+        "route": "/scripts/._inbox",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/inbox.js",
+        "route": "/scripts/inbox",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/inbox.js",
+        "route": "/scripts/inbox",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Index",
+    "canonicalKey": "index",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._index"
+    ],
+    "sourceProjects": [
+      "livocloud"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._index.js",
+        "route": "/scripts/._index",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Index3",
+    "canonicalKey": "index3",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._index3",
+      "/scripts/index3"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._index3.js",
+        "route": "/scripts/._index3",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/index3.js",
+        "route": "/scripts/index3",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/index3.js",
+        "route": "/scripts/index3",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Layerslider Init",
+    "canonicalKey": "init layerslider",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._layerslider-init",
+      "/scripts/layerslider-init"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/._layerslider-init.js",
+        "route": "/scripts/._layerslider-init",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/layerslider-init.js",
+        "route": "/scripts/layerslider-init",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/frontend/pages/scripts/layerslider-init.js",
+        "route": "/scripts/layerslider-init",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Lock",
+    "canonicalKey": "lock",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._lock",
+      "/scripts/lock"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._lock.js",
+        "route": "/scripts/._lock",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/lock.js",
+        "route": "/scripts/lock",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/lock.js",
+        "route": "/scripts/lock",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Login",
+    "canonicalKey": "login",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/login",
+      "/scripts/._login",
+      "/scripts/login"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile",
+      "pacer-prototype-Core"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged",
+      "product-families/pacer-prototype-core-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._login.js",
+        "route": "/scripts/._login",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/login.js",
+        "route": "/scripts/login",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/login.js",
+        "route": "/scripts/login",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pacer-prototype-Core",
+        "path": "app.js:38",
+        "route": "/login",
+        "originApp": "product-families/pacer-prototype-core-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pacer-prototype-Core",
+        "path": "app.js:42",
+        "route": "/login",
+        "originApp": "product-families/pacer-prototype-core-merged"
+      }
+    ]
+  },
+  {
+    "name": "Login Soft",
+    "canonicalKey": "login soft",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._login-soft",
+      "/scripts/login-soft"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._login-soft.js",
+        "route": "/scripts/._login-soft",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/login-soft.js",
+        "route": "/scripts/login-soft",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/login-soft.js",
+        "route": "/scripts/login-soft",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "M",
+    "canonicalKey": "m",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "m "
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/assets/global/plugins/jquery.sparkline.min.js:5",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/jquery.sparkline.min.js:5",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/jquery.sparkline.js:2930",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/jquery.sparkline.js:2987",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/jquery.sparkline.js:2930",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/jquery.sparkline.js:2987",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/jquery.sparkline.js:2930",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/jquery.sparkline.js:2987",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/assets/global/plugins/jquery.sparkline.min.js:5",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/jquery.sparkline.min.js:5",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/jquery.sparkline.js:2930",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/jquery.sparkline.js:2987",
+        "route": "m ",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "M0 0",
+    "canonicalKey": "0 m0",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "M0,0"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/morris/raphael-min.js:9",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/morris/raphael-min.js:9",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "M0,0",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Maps Google",
+    "canonicalKey": "google maps",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._maps-google",
+      "/scripts/maps-google"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._maps-google.js",
+        "route": "/scripts/._maps-google",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/maps-google.js",
+        "route": "/scripts/maps-google",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/maps-google.js",
+        "route": "/scripts/maps-google",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Maps Vector",
+    "canonicalKey": "maps vector",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._maps-vector",
+      "/scripts/maps-vector"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._maps-vector.js",
+        "route": "/scripts/._maps-vector",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/maps-vector.js",
+        "route": "/scripts/maps-vector",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/maps-vector.js",
+        "route": "/scripts/maps-vector",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "N This",
+    "canonicalKey": "n this",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "+n,this);"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/typeahead/handlebars.min.js:28",
+        "route": "+n,this);",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/typeahead/handlebars.min.js:28",
+        "route": "+n,this);",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Navigate",
+    "canonicalKey": "navigate",
+    "aliases": [],
+    "kinds": [
+      "navigation"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/flot/jquery.flot.navigate.js:343",
+        "route": "",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/flot/jquery.flot.navigate.min.js:7",
+        "route": "",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/flot/jquery.flot.navigate.js:343",
+        "route": "",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/flot/jquery.flot.navigate.min.js:7",
+        "route": "",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Options Path",
+    "canonicalKey": "options path",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + options.path : "
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/tree-views/jquery.cookie.js:73",
+        "route": " + options.path : ",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Path",
+    "canonicalKey": "path",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + path : ",
+      "path"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox",
+      "pacer-ui"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged",
+      "product-families/pacer-ui-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/morris/raphael-min.js:9",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/onepage/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/morris/raphael-min.js:9",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/onepage/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/plugins/morris/raphael-min.js:10",
+        "route": "path",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pacer-ui",
+        "path": "app/pacer/plugins/angular/angular-cookies.js:291",
+        "route": " + path : ",
+        "originApp": "product-families/pacer-ui-merged"
+      }
+    ]
+  },
+  {
+    "name": "Portfolio",
+    "canonicalKey": "portfolio",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._portfolio",
+      "/scripts/portfolio"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._portfolio.js",
+        "route": "/scripts/._portfolio",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/portfolio.js",
+        "route": "/scripts/portfolio",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/._portfolio.js",
+        "route": "/scripts/._portfolio",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/portfolio.js",
+        "route": "/scripts/portfolio",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/portfolio.js",
+        "route": "/scripts/portfolio",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/frontend/pages/scripts/portfolio.js",
+        "route": "/scripts/portfolio",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Portlet Draggable",
+    "canonicalKey": "draggable portlet",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._portlet-draggable",
+      "/scripts/portlet-draggable"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._portlet-draggable.js",
+        "route": "/scripts/._portlet-draggable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/portlet-draggable.js",
+        "route": "/scripts/portlet-draggable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/portlet-draggable.js",
+        "route": "/scripts/portlet-draggable",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Process Env",
+    "canonicalKey": "env process",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + process.env["
+    ],
+    "sourceProjects": [
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-android-client/cordova/lib/check_reqs.js:209",
+        "route": " + process.env[",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Profile",
+    "canonicalKey": "profile",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._profile",
+      "/scripts/profile"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._profile.js",
+        "route": "/scripts/._profile",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/profile.js",
+        "route": "/scripts/profile",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/profile.js",
+        "route": "/scripts/profile",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Revo Slider Init",
+    "canonicalKey": "init revo slider",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._revo-slider-init",
+      "/scripts/revo-slider-init"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/._revo-slider-init.js",
+        "route": "/scripts/._revo-slider-init",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/frontend/pages/scripts/revo-slider-init.js",
+        "route": "/scripts/revo-slider-init",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/frontend/pages/scripts/revo-slider-init.js",
+        "route": "/scripts/revo-slider-init",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Scayt Service Path",
+    "canonicalKey": "path scayt service",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "scayt_servicePath"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/ckeditor/ckeditor.js:948",
+        "route": "scayt_servicePath",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/ckeditor/ckeditor.js:948",
+        "route": "scayt_servicePath",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Scripts",
+    "canonicalKey": "script",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/index.js",
+        "route": "/scripts",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/index.js",
+        "route": "/scripts",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Search",
+    "canonicalKey": "search",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._search",
+      "/scripts/search"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._search.js",
+        "route": "/scripts/._search",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/search.js",
+        "route": "/scripts/search",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/search.js",
+        "route": "/scripts/search",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Service Management",
+    "canonicalKey": "service",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/serviceManagement"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/serviceManagement.js",
+        "route": "/serviceManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/serviceManagement.js",
+        "route": "/serviceManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/serviceManagement.js",
+        "route": "/serviceManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/serviceManagement.js",
+        "route": "/serviceManagement",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Shape",
+    "canonicalKey": "shape",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "shape"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/amcharts/amcharts/amcharts.js:326",
+        "route": "shape",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/amcharts/amstockcharts/amcharts.js:326",
+        "route": "shape",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/amcharts/amcharts/amcharts.js:326",
+        "route": "shape",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/amcharts/amstockcharts/amcharts.js:326",
+        "route": "shape",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Advanced",
+    "canonicalKey": "advanced table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._table-advanced",
+      "/scripts/table-advanced"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._table-advanced.js",
+        "route": "/scripts/._table-advanced",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/table-advanced.js",
+        "route": "/scripts/table-advanced",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/table-advanced.js",
+        "route": "/scripts/table-advanced",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Ajax",
+    "canonicalKey": "ajax table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._table-ajax",
+      "/scripts/table-ajax"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._table-ajax.js",
+        "route": "/scripts/._table-ajax",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/table-ajax.js",
+        "route": "/scripts/table-ajax",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/table-ajax.js",
+        "route": "/scripts/table-ajax",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Editable",
+    "canonicalKey": "editable table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._table-editable",
+      "/scripts/table-editable"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._table-editable.js",
+        "route": "/scripts/._table-editable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/table-editable.js",
+        "route": "/scripts/table-editable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/table-editable.js",
+        "route": "/scripts/table-editable",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Managed",
+    "canonicalKey": "managed table",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._table-managed",
+      "/scripts/table-managed"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._table-managed.js",
+        "route": "/scripts/._table-managed",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/table-managed.js",
+        "route": "/scripts/table-managed",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/table-managed.js",
+        "route": "/scripts/table-managed",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Table Tree",
+    "canonicalKey": "table tree",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._table-tree",
+      "/scripts/table-tree"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._table-tree.js",
+        "route": "/scripts/._table-tree",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/table-tree.js",
+        "route": "/scripts/table-tree",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/table-tree.js",
+        "route": "/scripts/table-tree",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Tasks",
+    "canonicalKey": "task",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._tasks",
+      "/scripts/tasks"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._tasks.js",
+        "route": "/scripts/._tasks",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/tasks.js",
+        "route": "/scripts/tasks",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/tasks.js",
+        "route": "/scripts/tasks",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "The Path",
+    "canonicalKey": "path the",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + thePath + "
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8573",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8583",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:8995",
+        "route": " + thePath + ",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Timeline",
+    "canonicalKey": "timeline",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._timeline",
+      "/scripts/timeline"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._timeline.js",
+        "route": "/scripts/._timeline",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/timeline.js",
+        "route": "/scripts/timeline",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/timeline.js",
+        "route": "/scripts/timeline",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Todo",
+    "canonicalKey": "todo",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._todo",
+      "/scripts/todo"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._todo.js",
+        "route": "/scripts/._todo",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/todo.js",
+        "route": "/scripts/todo",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/todo.js",
+        "route": "/scripts/todo",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "U Path",
+    "canonicalKey": "path u",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "+u.path:"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/assets/global/plugins/jquery.cokie.min.js:9",
+        "route": "+u.path:",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/jquery.cokie.min.js:9",
+        "route": "+u.path:",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/assets/global/plugins/jquery.cokie.min.js:9",
+        "route": "+u.path:",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/jquery.cokie.min.js:9",
+        "route": "+u.path:",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Alert Dialog API",
+    "canonicalKey": "alert api dialog ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-alert-dialog-api",
+      "/scripts/ui-alert-dialog-api"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-alert-dialog-api.js",
+        "route": "/scripts/._ui-alert-dialog-api",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-alert-dialog-api.js",
+        "route": "/scripts/ui-alert-dialog-api",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-alert-dialog-api.js",
+        "route": "/scripts/ui-alert-dialog-api",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Blockui",
+    "canonicalKey": "blockui ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-blockui",
+      "/scripts/ui-blockui"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-blockui.js",
+        "route": "/scripts/._ui-blockui",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-blockui.js",
+        "route": "/scripts/ui-blockui",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-blockui.js",
+        "route": "/scripts/ui-blockui",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Bootstrap Growl",
+    "canonicalKey": "bootstrap growl ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-bootstrap-growl",
+      "/scripts/ui-bootstrap-growl"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-bootstrap-growl.js",
+        "route": "/scripts/._ui-bootstrap-growl",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-bootstrap-growl.js",
+        "route": "/scripts/ui-bootstrap-growl",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-bootstrap-growl.js",
+        "route": "/scripts/ui-bootstrap-growl",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Confirmations",
+    "canonicalKey": "confirmation ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-confirmations",
+      "/scripts/ui-confirmations"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-confirmations.js",
+        "route": "/scripts/._ui-confirmations",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-confirmations.js",
+        "route": "/scripts/ui-confirmations",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-confirmations.js",
+        "route": "/scripts/ui-confirmations",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Datepaginator",
+    "canonicalKey": "datepaginator ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-datepaginator",
+      "/scripts/ui-datepaginator"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-datepaginator.js",
+        "route": "/scripts/._ui-datepaginator",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-datepaginator.js",
+        "route": "/scripts/ui-datepaginator",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-datepaginator.js",
+        "route": "/scripts/ui-datepaginator",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Extended Modals",
+    "canonicalKey": "extended modal ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-extended-modals",
+      "/scripts/ui-extended-modals"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-extended-modals.js",
+        "route": "/scripts/._ui-extended-modals",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-extended-modals.js",
+        "route": "/scripts/ui-extended-modals",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-extended-modals.js",
+        "route": "/scripts/ui-extended-modals",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui General",
+    "canonicalKey": "general ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-general",
+      "/scripts/ui-general"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-general.js",
+        "route": "/scripts/._ui-general",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-general.js",
+        "route": "/scripts/ui-general",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-general.js",
+        "route": "/scripts/ui-general",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Idletimeout",
+    "canonicalKey": "idletimeout ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-idletimeout",
+      "/scripts/ui-idletimeout"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-idletimeout.js",
+        "route": "/scripts/._ui-idletimeout",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-idletimeout.js",
+        "route": "/scripts/ui-idletimeout",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-idletimeout.js",
+        "route": "/scripts/ui-idletimeout",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Nestable",
+    "canonicalKey": "nestable ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-nestable",
+      "/scripts/ui-nestable"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-nestable.js",
+        "route": "/scripts/._ui-nestable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-nestable.js",
+        "route": "/scripts/ui-nestable",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-nestable.js",
+        "route": "/scripts/ui-nestable",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Notific8",
+    "canonicalKey": "notific8 ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-notific8",
+      "/scripts/ui-notific8"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-notific8.js",
+        "route": "/scripts/._ui-notific8",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-notific8.js",
+        "route": "/scripts/ui-notific8",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-notific8.js",
+        "route": "/scripts/ui-notific8",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Toastr",
+    "canonicalKey": "toastr ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-toastr",
+      "/scripts/ui-toastr"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-toastr.js",
+        "route": "/scripts/._ui-toastr",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-toastr.js",
+        "route": "/scripts/ui-toastr",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-toastr.js",
+        "route": "/scripts/ui-toastr",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Ui Tree",
+    "canonicalKey": "tree ui",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/scripts/._ui-tree",
+      "/scripts/ui-tree"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/._ui-tree.js",
+        "route": "/scripts/._ui-tree",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/admin/pages/scripts/ui-tree.js",
+        "route": "/scripts/ui-tree",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/admin/pages/scripts/ui-tree.js",
+        "route": "/scripts/ui-tree",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "User Management",
+    "canonicalKey": "user",
+    "aliases": [
+      "Users"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/userManagement",
+      "/users"
+    ],
+    "sourceProjects": [
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/userManagement.js",
+        "route": "/userManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/userManagement.js",
+        "route": "/userManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/userManagement.js",
+        "route": "/userManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/userManagement.js",
+        "route": "/userManagement",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/js/pages/users.js",
+        "route": "/users",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/users.js",
+        "route": "/users",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/js/pages/users.js",
+        "route": "/users",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/js/pages/users.js",
+        "route": "/users",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "V Fp Addresses",
+    "canonicalKey": "addresse fp v",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "&v.fp.addresses."
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7046",
+        "route": "&v.fp.addresses.",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "V Fp Modified Macros",
+    "canonicalKey": "fp macro modified v",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "v.fp.modified_macros."
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:7841",
+        "route": "v.fp.modified_macros.",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "V Fp Saved Filter Groups",
+    "canonicalKey": "filter fp group saved v",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "v.fp.saved_filter_groups."
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomlivo",
+      "livomobile",
+      "livox"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomlivo",
+        "path": "web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livo-server/web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livox",
+        "path": "livo-server-web-ui/src/main/webapp/WEB-INF/report/js/reports_pack.js:6853",
+        "route": "v.fp.saved_filter_groups.",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Var Dpi Window Device Pixel Ratio 1 Parameters Push",
+    "canonicalKey": "1 device dpi parameters pixel push ratio var window",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      " + encodeURI(polyline));\n  }\n\n  /** Retina support **/\n  var dpi = window.devicePixelRatio || 1;\n  parameters.push("
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/gmaps/gmaps.js:1815",
+        "route": " + encodeURI(polyline));\n  }\n\n  /** Retina support **/\n  var dpi = window.devicePixelRatio || 1;\n  parameters.push(",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/gmaps/gmaps.js:1815",
+        "route": " + encodeURI(polyline));\n  }\n\n  /** Retina support **/\n  var dpi = window.devicePixelRatio || 1;\n  parameters.push(",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  },
+  {
+    "name": "Vi",
+    "canonicalKey": "vi",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "http://img.youtube.com/vi/"
+    ],
+    "sourceProjects": [
+      "livocloud",
+      "livomobile"
+    ],
+    "consolidatedFromApps": [
+      "product-families/livocloud-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/WEB-INF/assets/global/plugins/owl.carousel/owl.carousel.js:2203",
+        "route": "http://img.youtube.com/vi/",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livocloud",
+        "path": "WebContent/resources/adminpanel/global/plugins/owl.carousel/owl.carousel.js:2203",
+        "route": "http://img.youtube.com/vi/",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/WEB-INF/assets/global/plugins/owl.carousel/owl.carousel.js:2203",
+        "route": "http://img.youtube.com/vi/",
+        "originApp": "product-families/livocloud-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "livomobile",
+        "path": "livomobile-cloud/WebContent/resources/adminpanel/global/plugins/owl.carousel/owl.carousel.js:2203",
+        "route": "http://img.youtube.com/vi/",
+        "originApp": "product-families/livocloud-merged"
+      }
+    ]
+  }
+]
