@@ -3,7 +3,7 @@
 Industry: **Product Families**  
 Specialization: **Livocloud**
 
-This standalone application consolidates source-backed capabilities into 98 optimized features, including 98 visible data-backed or AI-enabled views. Its public demo SQLite database contains 0 sanitized source rows across 0 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 98 optimized features, including all 98 source-backed feature views. Its public demo SQLite database contains 0 sanitized source rows across 0 imported tables and 120 operational workflow records.
 
 ## Run locally
 
